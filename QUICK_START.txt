@@ -1,0 +1,68 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║         🎮 NUMBER GUESSING GAME - QUICK START 🎮          ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+📦 STEP 1: Install Pygame
+─────────────────────────────────────────────────────────────
+Terminal mein ye command run karo:
+
+    pip install pygame
+
+Ya:
+    pip3 install pygame
+
+─────────────────────────────────────────────────────────────
+
+🎮 STEP 2: Run the Game
+─────────────────────────────────────────────────────────────
+Terminal se folder mein jao aur run karo:
+
+    cd "/Users/ankushkumar/Desktop/Game/Number Guessing Game"
+    python3 number_guessing_game.py
+
+─────────────────────────────────────────────────────────────
+
+🎯 STEP 3: Play the Game!
+─────────────────────────────────────────────────────────────
+Controls:
+✓ Number keys (0-9)  : Type your guess
+✓ ENTER             : Submit guess
+✓ BACKSPACE         : Delete last digit
+✓ R                 : Restart game
+✓ ESC               : Quit game
+
+─────────────────────────────────────────────────────────────
+
+🎵 OPTIONAL: Add Sounds (Recommended!)
+─────────────────────────────────────────────────────────────
+Method 1 - Download Free Sounds:
+  1. Visit: https://freesound.org/
+  2. Download .wav format sounds
+  3. Save in sounds/ folder
+  4. Uncomment lines 91-95 in number_guessing_game.py
+
+Method 2 - Generate Simple Beeps:
+  1. Install: pip install numpy scipy
+  2. Run: python3 generate_sounds.py
+  3. Uncomment lines 91-95 in number_guessing_game.py
+
+─────────────────────────────────────────────────────────────
+
+📁 FILES STRUCTURE
+─────────────────────────────────────────────────────────────
+✓ number_guessing_game.py  → Main game (RUN THIS!)
+✓ README.md                → Detailed instructions
+✓ images/                  → All graphics (PROVIDED ✓)
+✓ sounds/                  → Sound effects (OPTIONAL)
+✓ generate_sounds.py       → Sound generator (OPTIONAL)
+
+─────────────────────────────────────────────────────────────
+
+🎊 THAT'S IT! ENJOY THE GAME!
+═════════════════════════════════════════════════════════════
+
+Agar koi problem aaye toh README.md padho!
+
+Happy Gaming! 🎮✨
